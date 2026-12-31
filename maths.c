@@ -15,4 +15,6 @@ int main(void) {
     else{
         printf("x is greater than y\n");
     }
+    int value = x + y;
+    printf("%i\n", value);
 }
